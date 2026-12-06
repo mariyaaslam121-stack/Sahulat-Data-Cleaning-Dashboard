@@ -26,7 +26,7 @@ st.dataframe(payments.head(10))
 
 st.subheader("Cleaning Report")
 
-with open("cleaned_output/cleaning_report.txt") as f:
+with open("cleaning_report.txt") as f:
     st.text(f.read())
 
     st.subheader("Data Visualizations")
