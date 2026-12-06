@@ -1,0 +1,4 @@
+SAHULAT DATA CLEANING REPORT
+Customers Cleaned: 1201
+Bookings Cleaned: 8073
+Payments Cleaned: 5088
